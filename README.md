@@ -1,6 +1,6 @@
 ## Tentang
 
-Proyek cicilan mobil ini merupakan salah satu proyek UKK (Uji Kompetensi Keahliah) dari sekolah saya. Proyek ini dibuat menggunakan framework Laravel dengan MySQL sebagai database. Tujuan Utamanya tentu saja untuk menyelesaikan UKK sebagai persyaratan untuk melaksanakan PKL (Praktek Kerja Lapangan) dan sebagai referensi proyek dasar untuk SMK jurusan RPL (Rekayasa Perangkat Lunak). 
+Proyek cicilan mobil ini merupakan salah satu proyek UKK (Uji Kompetensi Keahlian) dari SMK saya. Proyek ini dibuat menggunakan framework Laravel dengan MySQL sebagai database. Tujuan utamanya tentu saja untuk menyelesaikan UKK sebagai persyaratan untuk melaksanakan PKL (Praktek Kerja Lapangan) dan sebagai referensi proyek dasar untuk SMK jurusan RPL (Rekayasa Perangkat Lunak). 
 
 ## Fitur Utama
 
@@ -29,12 +29,17 @@ Proyek cicilan mobil ini merupakan salah satu proyek UKK (Uji Kompetensi Keahlia
     git clone https://github.com/TriziLah/cicilan-mobil-app.git
     ```
 
-3. **Install Depedencies** dengan menggunakan composer
+3. **Masuk ke Dalam Folder Proyek**
+    ```bash
+    cd cicilan-mobil-app
+    ```
+
+4. **Install Depedencies** dengan menggunakan composer
     ```bash
     composer install
     ```
 
-4. **Generate App Key**
+5. **Generate App Key**
     ```bash
     php artisan key:generate
     ```
@@ -65,19 +70,19 @@ Gunakan `DB_USERNAME=root` dan kosongkan `DB_PASSWORD=` untuk user *root*.
 Jika sudah selesai melakukan Instalasi dan Configurasi, maka sekarang tinggal jalankan beberapa perintah ini agar aplikasi dapat berjalan dengan benar.
 
 - Migrasi untuk tables pada database:
-```bash
-php artisan migrate
-```
+  ```bash
+  php artisan migrate
+  ```
 
 - Jalankan DatabseSeeder untuk mengisi data akun petugas dan admin
-```bash
-php artisan db:seed DatabaseSeeder
-``` 
+  ```bash
+  php artisan db:seed DatabaseSeeder
+  ``` 
 
 - Jalankan aplikasi Laravel
-```bash
-php artisan serve
-```
+  ```bash
+  php artisan serve
+  ```
 
 Aplikasi sudah berjalan dan selamat eksplorasi
 
