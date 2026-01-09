@@ -23,13 +23,13 @@ class DatabaseSeeder extends Seeder
         DB::table("petugas")->insert([
             'nama_petugas' => 'Chris',
             'username' => 'admin',
-            'password' => Hash::make('a'),
+            'password' => Hash::make('admin123_'),
             'hak' => 'admin',
         ]);
         DB::table("petugas")->insert([
             'nama_petugas' => 'Ayu',
             'username' => 'petugas',
-            'password' => Hash::make('a'),
+            'password' => Hash::make('petugas1_'),
             'hak' => 'petugas',
         ]);
     }
