@@ -43,10 +43,13 @@ Proyek cicilan mobil ini merupakan salah satu proyek UKK (Ujian Kenaikan Kelas) 
 
 Pastikan sudah *DBMS* sudah terinstall, disini saya menggunakan *MySQL* sebagai *DBMS* nya. Untuk penginstalan, saya menggunakan XAMPP, bisa install disini https://www.apachefriends.org/download.html. Jika sudah terinstall, nyalakan Apache (untuk web server lokal) dan MySQL.
 
+
 **Configurasi env** 
+
 Ubah nama file `.env.example` menjadi `.env`, atau buat file `.env` baru dan salin semua yang ada di `env.example`
 
 **Setup Database**
+
 Ganti configurasi database sesuai dengan yang digunakan, contoh:
 ```bash
 DB_CONNECTION=mysql
@@ -80,10 +83,14 @@ Aplikasi sudah berjalan dan selamat eksplorasi
 
 ## Login
 Gunakan kredensial ini untuk melakukan login:
+
 **Admin**
+
 - Username: `admin`
 - Password: `admin123_`
+
 **Petugas**
+
 - Username: `petugas`
 - Password: `petugas1_`
 
