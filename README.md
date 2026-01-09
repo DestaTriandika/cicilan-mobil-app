@@ -1,6 +1,6 @@
 ## Tentang
 
-Proyek cicilan mobil ini merupakan salah satu proyek UKK (Ujian Kenaikan Kelas) dari sekolah saya. Proyek ini dibuat menggunakan framework Laravel dengan MySQL sebagai database. Tujuan Utamanya tentu saja untuk menyelesaikan UKK sebagai persyaratan untuk melaksanakan PKL (Praktek Kerja Lapangan) dan sebagai referensi proyek dasar untuk SMK jurusan RPL (Rekayasa Perangkat Lunak). 
+Proyek cicilan mobil ini merupakan salah satu proyek UKK (Uji Kompetensi Keahliah) dari sekolah saya. Proyek ini dibuat menggunakan framework Laravel dengan MySQL sebagai database. Tujuan Utamanya tentu saja untuk menyelesaikan UKK sebagai persyaratan untuk melaksanakan PKL (Praktek Kerja Lapangan) dan sebagai referensi proyek dasar untuk SMK jurusan RPL (Rekayasa Perangkat Lunak). 
 
 ## Fitur Utama
 
