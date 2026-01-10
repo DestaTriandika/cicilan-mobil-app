@@ -1,93 +1,117 @@
+# Aplikasi Cicilan Mobil
+
 ## Tentang
 
-Proyek cicilan mobil ini merupakan salah satu proyek UKK (Uji Kompetensi Keahlian) dari SMK saya. Proyek ini dibuat menggunakan framework Laravel dengan MySQL sebagai database. Tujuan utamanya tentu saja untuk menyelesaikan UKK sebagai persyaratan untuk melaksanakan PKL (Praktek Kerja Lapangan) dan sebagai referensi proyek dasar untuk SMK jurusan RPL (Rekayasa Perangkat Lunak). 
+Proyek ini adalah proyek UKK (Uji Kompetensi Keahlian) yang dibuat sebagai bagian dari persyaratan sebelum melaksanakan PKL (Praktek Kerja Lapangan) di SMK.
+
+Proyek ini dibuat menggunakan framework Laravel dengan MySQL sebagai database. Selain untuk keperluan UKK, aplikasi ini juga ditujukan sebagai referensi proyek **dasar** bagi siswa SMK jurusan RPL (Rekayasa Perangkat Lunak) dalam mempelajari pengembangan aplikasi web berbasis PHP.
 
 ## Fitur Utama
 
-- **Authentication** untuk login sebagai admin dan petugas
-- **CRUD** untuk menampillkan, menambahkan, edit, dan menghapus data dari database
-- **Mantis Bootstrap** sebagai template desain dan beberapa fitur aplikasi
-- **Search** dengan menggunakan datatables dari bootstrap
+- **Authentication** 
+  - Untuk login sebagai **admin** dan **petugas**
+- **CRUD** 
+  - Mengelola data dari database
+- **Template Admin** 
+  - Menggunakan Mantis Bootstrap sebagai template desain dan beberapa fitur aplikasi
+- **Pencarian & Tabel Data** 
+  - Menggunakan DataTables Bootstrap untuk fitur search dan pagination
+
+## Teknologi yang Digunakan
+
+- PHP
+- Framework Laravel
+- MySQL
+- Bootstrap (Mantis Template)
+- Composer
 
 ---
 
-# Instalasi dan Configurasi
+## Instalasi dan Konfigurasi
 
-## Penginstalan
+### Inisialisasi
 
-1. **Inisialisasi** pastikan sudah terinstall composer dan php. Cek dengan
-    ```bash
-    composer -v
-    ```
-    ```bash
-    PHP -v
-    ```
-    Jika versi composer dan php muncul, maka sudah tersintal
+Pastikan sudah terinstal 
+- **Git**
+- **PHP**
+- **Composer**
+- **DBMS MySQL** (saya menggunakan XAMPP)
 
-2. **Clone Repository** menggunakan terminal bawaan OS (pastikan sudah terinstall git)
+Cek Instalasi PHP dan Composer:
+```bash
+php -v
+composer -v
+```
+
+### Instalasi Proyek
+
+1. **Clone Repository**
     ```bash
     git clone https://github.com/TriziLah/cicilan-mobil-app.git
     ```
 
-3. **Masuk ke Dalam Folder Proyek**
+2. **Masuk ke Dalam Folder Proyek**
     ```bash
     cd cicilan-mobil-app
     ```
 
-4. **Install Depedencies** dengan menggunakan composer
+3. **Install Dependencies**
     ```bash
     composer install
     ```
 
-5. **Generate App Key**
-    ```bash
-    php artisan key:generate
-    ```
+### Konfigurasi Proyek
 
-## Confirugasi Database
+**Konfigurasi env** 
 
-Pastikan sudah *DBMS* sudah terinstall, disini saya menggunakan *MySQL* sebagai *DBMS* nya. Untuk penginstalan, saya menggunakan XAMPP, bisa install disini https://www.apachefriends.org/download.html. Jika sudah terinstall, nyalakan Apache (untuk web server lokal) dan MySQL.
+Ubah nama file `.env.example` menjadi `.env`, atau buat file `.env` baru dan salin semua yang ada di `env.example` ke dalam file `.env`
 
-
-**Configurasi env** 
-
-Ubah nama file `.env.example` menjadi `.env`, atau buat file `.env` baru dan salin semua yang ada di `env.example`
+**Generate App Key**
+```bash
+php artisan key:generate
+```
 
 **Setup Database**
 
-Ganti configurasi database sesuai dengan yang digunakan, contoh:
-```bash
+Sesuaikan konfigurasi database pada file `.env`:
+```env
 DB_CONNECTION=mysql
 DB_HOST=127.0.0.1
 DB_PORT=3306
 DB_DATABASE=cicilan_kendaraan_db
-DB_USERNAME=admin
-DB_PASSWORD=123
+DB_USERNAME=root
+DB_PASSWORD=
 ```
-Gunakan `DB_USERNAME=root` dan kosongkan `DB_PASSWORD=` untuk user *root*.
 
-# Jalankan
-Jika sudah selesai melakukan Instalasi dan Configurasi, maka sekarang tinggal jalankan beberapa perintah ini agar aplikasi dapat berjalan dengan benar.
+### Jalankan Aplikasi
 
-- Migrasi untuk tables pada database:
-  ```bash
-  php artisan migrate
-  ```
+Pastikan MySQL sudah berjalan di XAMPP
 
-- Jalankan DatabseSeeder untuk mengisi data akun petugas dan admin
-  ```bash
-  php artisan db:seed DatabaseSeeder
-  ``` 
+1. **Migrasi Database**
+   ```bash
+   php artisan migrate
+   ```
+   Pilih Yes jika muncul sebuah pilihan untuk membuat database baru.
 
-- Jalankan aplikasi Laravel
-  ```bash
-  php artisan serve
-  ```
+   Jika Laravel tidak memunculkan untuk membuat database secara otomatis, maka buat dulu database dengan nama `cicilan_kendaraan_db`
 
-Aplikasi sudah berjalan dan selamat eksplorasi
+2. **Jalankan Seeder**
+   ```bash
+   php artisan db:seed DatabaseSeeder
+   ```
+
+3. **Jalankan Server Laravel**
+   ```bash
+   php artisan serve
+   ```
+
+Aplikasi akan berjalan di:
+```
+http://127.0.0.1:8000
+```
 
 ## Login
-Gunakan kredensial ini untuk melakukan login:
+Gunakan kredensial ini untuk melakukan demo dan pengembangan lokal:
 
 **Admin**
 
@@ -99,10 +123,10 @@ Gunakan kredensial ini untuk melakukan login:
 - Username: `petugas`
 - Password: `petugas1_`
 
-Untuk mematikan aplikasi, gunakan shortcut `Ctrl+C` pada terminal yang menjalankan `php artisan serve`
+Untuk mematikan aplikasi, gunakan `Ctrl+C` pada terminal yang menjalankan `php artisan serve`
 
 ---
 
-# Akhir Kata
+## Penutup
 
-Proyek ini ditujukan sebagai sebuah pelajaran dan referensi proyek dasar bahasa pemrograman *PHP* dengan framework *Laravel*. Saya menyadari masih banyak kekurangan pada proyek ini, saat ini saya masih memeliharanya dan mungkin akan melakukan update kedepannya.
+Proyek ini dibuat sebagai media pembelajaran dan referensi proyek dasar pengembangan aplikasi web menggunakan **PHP** dan **Laravel**. Saya menyadari masih banyak kekurangan pada aplikasi ini, dan mungkin saya akan melakukan update kedepannya.
